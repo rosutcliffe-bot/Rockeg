@@ -41,7 +41,7 @@ def simulate(F_burn, verbose = False):
 
 print("1")
 
-target = 250
+target = 275
 tol = 0.1
 lo = Fgrav
 hi = 200
